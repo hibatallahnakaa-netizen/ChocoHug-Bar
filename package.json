@@ -1,0 +1,32 @@
+{
+  "name": "chocohug-bar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ChocoHug Bar - Système de commande de chocolat chaud",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev": "npm-run-all --parallel dev:backend dev:frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "start:backend": "npm run start --workspace backend",
+    "build": "npm run build --workspace frontend",
+    "lint": "npm run lint --workspace backend && npm run lint --workspace frontend",
+    "test": "npm run test --workspace backend",
+    "test:watch": "npm run test:watch --workspace backend",
+    "test:coverage": "npm run test:coverage --workspace backend",
+    "verify": "npm run lint && npm run test && npm run build"
+  },
+  "devDependencies": {
+    "npm-run-all": "4.1.5"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "esbuild@0.24.2": true
+  }
+}

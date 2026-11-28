@@ -1,0 +1,40 @@
+:root {
+  --color-burgundy: #662117;
+  --color-burgundy-dark: #531a12;
+  --color-espresso: #3d140e;
+  --color-chocolate: #5c2418;
+  --color-milk-chocolate: #7a3222;
+  --color-cream: #f5eed8;
+  --color-vanilla: #fff8e7;
+  --color-caramel: #e5a94c;
+  --color-gold: #f2b857;
+
+  --color-ink: #3d140e;
+  --color-muted: #86604d;
+  --color-line: rgba(102, 33, 23, 0.16);
+  --color-success: #4d6b3d;
+  --color-danger: #9a3524;
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Comic Sans MS', cursive;
+
+  --shadow-soft: 0 16px 44px rgba(61, 20, 14, 0.1);
+  --shadow-lift: 0 22px 48px rgba(61, 20, 14, 0.18);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+
+  --bs-primary: #662117;
+  --bs-primary-rgb: 102, 33, 23;
+  --bs-secondary: #7a3222;
+  --bs-secondary-rgb: 122, 50, 34;
+  --bs-body-color: #3d140e;
+  --bs-body-bg: #fff8e7;
+  --bs-body-font-family: 'DM Sans', 'Segoe UI', system-ui, sans-serif;
+  --bs-body-font-size: 1rem;
+  --bs-link-color: #662117;
+  --bs-link-hover-color: #7a3222;
+  --bs-border-radius: 14px;
+  --bs-border-color: rgba(102, 33, 23, 0.16);
+}

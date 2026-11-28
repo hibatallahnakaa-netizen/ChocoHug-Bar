@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Illustration of a segmented chocolate bar partially emerging from a cream wrapper with golden details and polka dots">
+  <!-- ChocoHug Bar illustration system: flat vector, 4px primary outlines, 2px detail lines, burgundy / chocolate / cream / caramel palette. -->
+  <defs>
+    <clipPath id="chb-bar-clip">
+      <rect x="68" y="92" width="184" height="122" rx="12" />
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="160" cy="283" rx="112" ry="14" fill="#C9A879" opacity="0.45" />
+
+    <path d="M48 82h224v142c0 10-8 18-18 18H66c-10 0-18-8-18-18Z" fill="#FFF8E7" stroke="#C9873F" stroke-width="4" />
+    <path d="M48 82 26 54l68 8 22 20Z" fill="#F3E2C1" stroke="#C9873F" stroke-width="4" />
+    <path d="M272 82l22-28-68 8-22 20Z" fill="#F3E2C1" stroke="#C9873F" stroke-width="4" />
+    <path d="M48 82h224" fill="none" stroke="#E5A94C" stroke-width="4" />
+    <path d="M58 100h204" fill="none" stroke="#E5A94C" stroke-width="2" opacity="0.7" />
+
+    <g transform="rotate(-4 160 153)">
+      <rect x="68" y="92" width="184" height="122" rx="12" fill="#5C2418" stroke="#3D140E" stroke-width="4" />
+      <g clip-path="url(#chb-bar-clip)">
+        <g fill="none" stroke="#2C0E09" stroke-width="4" opacity="0.55">
+          <path d="M114 92v122M160 92v122M206 92v122" />
+          <path d="M68 133h184M68 174h184" />
+        </g>
+        <g fill="#8B4A2B" opacity="0.55">
+          <rect x="77" y="101" width="29" height="24" rx="5" />
+          <rect x="123" y="101" width="29" height="24" rx="5" />
+          <rect x="169" y="101" width="29" height="24" rx="5" />
+          <rect x="215" y="101" width="29" height="24" rx="5" />
+        </g>
+        <path d="M79 104h162" fill="none" stroke="#E5A94C" stroke-width="4" opacity="0.45" />
+        <g fill="none" stroke="#F3D7A9" stroke-width="2" opacity="0.7">
+          <path d="M82 145h20M128 145h20M174 145h20M220 145h20" />
+          <path d="M82 186h20M128 186h20M174 186h20M220 186h20" />
+        </g>
+      </g>
+    </g>
+
+    <path d="M44 176h232v50c0 10-8 18-18 18H62c-10 0-18-8-18-18Z" fill="#FFF8E7" stroke="#C9873F" stroke-width="4" />
+    <path d="M52 185h216v13H52Z" fill="#E5A94C" opacity="0.55" />
+    <path d="M60 208c34 12 166 12 200 0" fill="none" stroke="#C9873F" stroke-width="4" opacity="0.65" />
+
+    <g fill="#E5A94C">
+      <circle cx="76" cy="216" r="3.5" />
+      <circle cx="102" cy="222" r="3" />
+      <circle cx="128" cy="216" r="3.5" />
+      <circle cx="192" cy="216" r="3.5" />
+      <circle cx="218" cy="222" r="3" />
+      <circle cx="244" cy="216" r="3.5" />
+    </g>
+    <g fill="none" stroke="#C9873F" stroke-width="2">
+      <path d="M140 216q10-10 20 0" />
+      <path d="M160 212q10-10 20 0" />
+    </g>
+    <g fill="#E5A94C" opacity="0.85">
+      <path d="m40 46 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" />
+      <path d="m282 50 2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5Z" />
+    </g>
+  </g>
+</svg>

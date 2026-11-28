@@ -1,0 +1,7 @@
+[
+  { "id": "marshmallows", "name": "Marshmallows", "price": 1, "available": true },
+  { "id": "whipped-cream", "name": "Whipped Cream", "price": 1.5, "available": true },
+  { "id": "oreo", "name": "Oreo Crumbs", "price": 2, "available": true },
+  { "id": "caramel", "name": "Caramel Drizzle", "price": 1.5, "available": true },
+  { "id": "chocolate-chips", "name": "Chocolate Chips", "price": 1, "available": true }
+]

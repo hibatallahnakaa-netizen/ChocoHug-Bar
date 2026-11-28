@@ -1,0 +1,42 @@
+[
+  {
+    "id": "classic-hug",
+    "name": "Classic Hug",
+    "description": "Smooth and creamy milk chocolate.",
+    "basePrice": 8,
+    "available": true,
+    "image": "/images/classic-hug.svg",
+    "accent": "#C97B3C",
+    "label": "The original"
+  },
+  {
+    "id": "dark-hug",
+    "name": "Dark Hug",
+    "description": "Rich and intense dark chocolate.",
+    "basePrice": 9,
+    "available": true,
+    "image": "/images/dark-hug.svg",
+    "accent": "#8B4A2B",
+    "label": "Intense"
+  },
+  {
+    "id": "white-hug",
+    "name": "White Hug",
+    "description": "Sweet and silky white chocolate.",
+    "basePrice": 9,
+    "available": true,
+    "image": "/images/white-hug.svg",
+    "accent": "#E8CFA8",
+    "label": "Silky"
+  },
+  {
+    "id": "strawberry-hug",
+    "name": "Strawberry Hug",
+    "description": "A delicious strawberry and chocolate combination.",
+    "basePrice": 10,
+    "available": true,
+    "image": "/images/strawberry-hug.svg",
+    "accent": "#B65262",
+    "label": "Dreamy"
+  }
+]

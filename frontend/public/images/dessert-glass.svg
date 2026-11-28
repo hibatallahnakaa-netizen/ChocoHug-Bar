@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Illustration of a layered dessert glass with a vanilla base, chocolate topping and three raspberry clusters">
+  <!-- ChocoHug Bar illustration system: flat vector, 4px primary outlines, 2px detail lines, burgundy / chocolate / cream / caramel palette. -->
+  <defs>
+    <clipPath id="dg-glass-clip">
+      <path d="M86 104h148l-18 148c-2 15-13 24-27 24h-58c-14 0-25-9-27-24Z" />
+    </clipPath>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="160" cy="286" rx="90" ry="13" fill="#C9A879" opacity="0.45" />
+
+    <path d="M76 92h168l-20 164c-2 18-16 30-34 30h-60c-18 0-32-12-34-30Z" fill="#FFF8E7" stroke="#C9873F" stroke-width="4" />
+
+    <g clip-path="url(#dg-glass-clip)">
+      <rect x="80" y="110" width="160" height="170" fill="#FFF2D8" />
+      <path d="M80 188c24 10 136 10 160 0v14c-24 10-136 10-160 0Z" fill="#E5A94C" opacity="0.5" />
+      <path d="M80 112c24 10 136 10 160 0v76c-24 10-136 10-160 0Z" fill="#5C2418" />
+      <path d="M88 122c24 8 120 8 144 0" fill="none" stroke="#8B4A2B" stroke-width="4" opacity="0.7" />
+      <path d="M94 199c22 8 110 8 132 0" fill="none" stroke="#FFF8E7" stroke-width="4" opacity="0.75" />
+      <path d="M104 130c7 42 7 88 2 120" fill="none" stroke="#FFF8E7" stroke-width="4" opacity="0.35" />
+      <path d="M214 132c-5 38-5 80-2 112" fill="none" stroke="#C9873F" stroke-width="4" opacity="0.3" />
+    </g>
+
+    <path d="M76 92h168l-20 164c-2 18-16 30-34 30h-60c-18 0-32-12-34-30Z" fill="none" stroke="#C9873F" stroke-width="4" />
+    <ellipse cx="160" cy="94" rx="86" ry="22" fill="#F3E2C1" stroke="#C9873F" stroke-width="4" />
+    <ellipse cx="160" cy="95" rx="75" ry="14" fill="#FDF6E6" />
+    <path d="M128 108c12-10 24-10 36 0s24 8 34-2" fill="none" stroke="#FFF8E7" stroke-width="4" opacity="0.9" />
+
+    <g>
+      <g fill="#B65262" stroke="#5C2418" stroke-width="4">
+        <circle cx="118" cy="94" r="7" />
+        <circle cx="127" cy="87" r="8" />
+        <circle cx="136" cy="94" r="7" />
+        <circle cx="123" cy="101" r="7" />
+        <circle cx="132" cy="102" r="6" />
+      </g>
+      <g fill="#FFF8E7">
+        <circle cx="118" cy="92" r="1.6" />
+        <circle cx="127" cy="85" r="1.6" />
+        <circle cx="136" cy="92" r="1.6" />
+        <circle cx="123" cy="99" r="1.6" />
+      </g>
+      <path d="M127 79q4-8 10-3" fill="none" stroke="#5C2418" stroke-width="4" />
+    </g>
+
+    <g>
+      <g fill="#B65262" stroke="#5C2418" stroke-width="4">
+        <circle cx="151" cy="82" r="7" />
+        <circle cx="160" cy="75" r="8" />
+        <circle cx="169" cy="82" r="7" />
+        <circle cx="156" cy="90" r="7" />
+        <circle cx="165" cy="91" r="6" />
+      </g>
+      <g fill="#FFF8E7">
+        <circle cx="151" cy="80" r="1.6" />
+        <circle cx="160" cy="73" r="1.6" />
+        <circle cx="169" cy="80" r="1.6" />
+        <circle cx="156" cy="88" r="1.6" />
+      </g>
+      <path d="M160 67q4-8 10-3" fill="none" stroke="#5C2418" stroke-width="4" />
+    </g>
+
+    <g>
+      <g fill="#B65262" stroke="#5C2418" stroke-width="4">
+        <circle cx="184" cy="94" r="7" />
+        <circle cx="193" cy="87" r="8" />
+        <circle cx="202" cy="94" r="7" />
+        <circle cx="189" cy="101" r="7" />
+        <circle cx="198" cy="102" r="6" />
+      </g>
+      <g fill="#FFF8E7">
+        <circle cx="184" cy="92" r="1.6" />
+        <circle cx="193" cy="85" r="1.6" />
+        <circle cx="202" cy="92" r="1.6" />
+        <circle cx="189" cy="99" r="1.6" />
+      </g>
+      <path d="M193 79q4-8 10-3" fill="none" stroke="#5C2418" stroke-width="4" />
+    </g>
+
+    <path d="M112 272h96l8 14h-112Z" fill="#F3E2C1" stroke="#C9873F" stroke-width="4" />
+    <path d="m52 70 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#E5A94C" opacity="0.85" />
+    <path d="m270 62 2.5 7 7 2.5-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5Z" fill="#E5A94C" opacity="0.85" />
+  </g>
+</svg>
