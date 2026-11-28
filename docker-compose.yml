@@ -1,0 +1,30 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        NODE_VERSION: ${NODE_VERSION:-20}
+    image: chocohug-backend:${IMAGE_TAG:-local}-node${NODE_VERSION:-20}
+    environment:
+      NODE_ENV: production
+      PORT: 5000
+      CORS_ORIGIN: http://localhost:3000
+      ORDERS_FILE: /app/data/orders.json
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-chocohug-local-token}
+    volumes:
+      - chocohug-data:/app/data
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+      args:
+        NODE_VERSION: ${NODE_VERSION:-20}
+    image: chocohug-frontend:${IMAGE_TAG:-local}-node${NODE_VERSION:-20}
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  chocohug-data:
